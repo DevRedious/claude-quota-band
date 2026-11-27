@@ -1,5 +1,13 @@
 {
   "name": "claude-quota-band",
-  "owner": { "name": "DevRedious" },
-  "plugins": [{ "name": "quota-band", "source": "./" }]
+  "description": "Bandeau des quotas Claude (5 h / semaine) avec barres de progression fines",
+  "owner": {
+    "name": "DevRedious"
+  },
+  "plugins": [
+    {
+      "name": "quota-band",
+      "source": "./"
+    }
+  ]
 }
