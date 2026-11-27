@@ -6,6 +6,5 @@
   "license": "MIT",
   "author": {
     "name": "DevRedious"
-  },
-  "icon": "./.claude-plugin/icon.png"
+  }
 }
