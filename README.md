@@ -21,3 +21,7 @@ claude plugin install quota-band --marketplace DevRedious/claude-quota-band
 Dans l'application de bureau, là où `/plugin` ne fonctionne pas : cliquez sur **+** à côté de la zone de saisie, puis **Plugins**, **Add marketplace** avec `DevRedious/claude-quota-band`, puis **Add plugin**.
 
 Les quotas ne s'affichent qu'avec un abonnement Claude (Pro / Max) ; le bandeau attend la première réponse du modèle pour avoir des chiffres.
+
+## Licence
+
+MIT — voir [LICENSE](LICENSE).

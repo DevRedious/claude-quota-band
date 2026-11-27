@@ -1,1 +1,10 @@
-{ "name": "quota-band", "version": "0.1.0", "description": "Bandeau au-dessus du chat : quotas 5 h et 7 jours avec barres de progression", "types": "./types/index.d.ts" }
+{
+  "name": "quota-band",
+  "version": "0.1.0",
+  "description": "Bandeau au-dessus du chat : quotas 5 h et 7 jours avec barres de progression",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "DevRedious"
+  }
+}
