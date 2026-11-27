@@ -30,7 +30,20 @@ Un bandeau fin au-dessus de la zone de saisie de Claude Code qui affiche, sur un
 
 ## Installation
 
-Dans une session Claude Code (terminal) :
+### Application Claude Desktop
+
+1. Ouvrez une conversation dans l'onglet **Code**.
+2. Cliquez sur **+** à côté de la zone de saisie, puis sur **Plugins**.
+3. Cliquez sur **Add marketplace** et saisissez `DevRedious/claude-quota-band`.
+4. Cliquez sur **Add plugin** et choisissez **quota-band**.
+
+Le bandeau apparaît au-dessus de la zone de saisie dès la première réponse du modèle.
+
+> Dans les sessions de l'onglet Code, la commande `/plugin` n'est pas disponible : passez par le menu ci-dessus, ou installez le plugin depuis un terminal (voir plus bas). Un plugin installé depuis le terminal avec la portée « user » se charge aussi dans l'application.
+
+### Claude Code (terminal)
+
+Dans une session Claude Code :
 
 ```
 /plugin install quota-band --marketplace DevRedious/claude-quota-band
@@ -38,15 +51,16 @@ Dans une session Claude Code (terminal) :
 
 Répondez `y` pour ajouter la marketplace, puis choisissez la portée (« user » recommandé).
 
-Depuis un shell :
+Ou directement depuis un shell :
 
 ```
 claude plugin install quota-band --marketplace DevRedious/claude-quota-band
 ```
 
-Dans l'application de bureau, là où `/plugin` ne fonctionne pas : cliquez sur **+** à côté de la zone de saisie, puis **Plugins**, **Add marketplace** avec `DevRedious/claude-quota-band`, puis **Add plugin**.
+### Utilisation
 
-Les quotas ne s'affichent qu'avec un abonnement Claude (Pro / Max) ; le bandeau attend la première réponse du modèle pour avoir des chiffres.
+- `/quotas` masque ou réaffiche le bandeau.
+- Les quotas ne s'affichent qu'avec un abonnement Claude (Pro / Max) ; le bandeau attend la première réponse du modèle pour avoir des chiffres.
 
 ## Licence
 
